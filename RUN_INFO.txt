@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-22 13:16:50",
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "seaborn": "0.13.2",
+  "xgboost": "3.4.1",
+  "torch": "2.15.0+cpu",
+  "shap": "0.54.1",
+  "joblib": "1.6.0",
+  "psutil": "7.2.2",
+  "demo_mode": false,
+  "data_source": "1 CSV file(s) from d:\\ioT\\data",
+  "data_path": "d:\\ioT\\data",
+  "consistency_audit": "PASS"
+}
