@@ -1,0 +1,4 @@
+﻿model,size_KB,latency_us_p50,latency_us_p95,throughput_fl_s,params,fit_seconds,deployment_tier
+LR,1.4,83.9,103.7,11460546,69.0,12.0,Edge
+XGB,1621.9,373.3,509.0,556642,,14.28,Server
+NN,70.0,75.0,95.2,5486939,17153.0,31.43,Edge-Nano

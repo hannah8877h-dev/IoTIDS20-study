@@ -1,0 +1,4 @@
+﻿pair,statistic,p_value
+XGB vs NN,0.0,0.001953125
+XGB vs LR,0.0,0.001953125
+NN vs LR,0.0,0.001953125

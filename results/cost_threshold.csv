@@ -1,0 +1,4 @@
+﻿model,tau_star,cost_default,cost_optimized,cost_reduction_pct,TPR_after,FPR_after,MCC_after
+LR,0.0256,97262.0,5306.0,94.5446,0.9997,0.4781,0.6733
+XGB,0.031,4199.0,602.0,85.6633,0.9998,0.9563,0.9749
+NN,0.026,5171.0,1615.0,68.7681,0.9999,0.8399,0.9094
